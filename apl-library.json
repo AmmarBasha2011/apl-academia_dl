@@ -1,0 +1,20 @@
+{
+  "name": "academia_dl",
+  "package": "academia-dl",
+  "version": "1.0.0",
+  "title": "مكتبة academia_dl للغة APL",
+  "description": "مكتبة academia_dl للغة APL. كلمات عربية للغة APL تلف حزمة academia_dl.",
+  "entry": "academia_dl_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "academia-dl"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "academia_dl"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-academia_dl"
+}
